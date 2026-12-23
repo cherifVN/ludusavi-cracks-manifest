@@ -1,0 +1,57 @@
+name: Update Ludusavi Cracks Manifest
+on:
+  schedule:
+    - cron: "45 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Generate manifest
+        run: python generate_manifest.py
+
+      - name: Publish daily squashed commit to data branch
+        run: |
+          mv cracks-manifest.yaml /tmp/cracks-manifest.yaml
+
+          git config user.name "github-actions[bot]"
+          git config user.email "actions@github.local"
+
+          git fetch origin data || true
+          if git rev-parse --verify origin/data >/dev/null 2>&1; then
+            git checkout -B data origin/data
+          else
+            git checkout --orphan data
+          fi
+
+          git rm -rf . 2>/dev/null || true
+          mv /tmp/cracks-manifest.yaml cracks-manifest.yaml
+          git add cracks-manifest.yaml
+
+          TODAY=$(date -u +'%Y-%m-%d')
+          MSG="chore(data): update $TODAY"
+          LAST_MSG=$(git log -1 --pretty=%s 2>/dev/null || echo "")
+
+          if ! git diff --staged --quiet; then
+            if [ "$LAST_MSG" = "$MSG" ]; then
+              git commit --amend -m "$MSG"
+            else
+              git commit -m "$MSG"
+            fi
+            git push --force-with-lease -u origin data
+          fi
