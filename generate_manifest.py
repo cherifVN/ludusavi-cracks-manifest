@@ -1,3 +1,7 @@
+# Copyright (c) 2026 cherifVN
+# SPDX-License-Identifier: MIT
+# Repository: https://github.com/cherifVN/ludusavi-cracks-manifest
+
 import urllib.request
 import yaml
 

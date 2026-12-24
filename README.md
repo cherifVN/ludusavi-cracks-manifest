@@ -1,7 +1,3 @@
-# Copyright (c) 2026 cherifVN
-# SPDX-License-Identifier: MIT
-# Repository: https://github.com
-
 # ludusavi-cracks-manifest
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
