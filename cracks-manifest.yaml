@@ -530462,6 +530462,38 @@ Hat Trick Header:
       - save
       when:
       - os: windows
+'Hatarake!: Working Hard! Even though I getting isekai''d!':
+  files:
+    <winAppData>/GSE Saves/4484350:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/Goldberg SteamEmu Saves/4484350:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/Steam/CODEX/4484350:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winPublic>/Documents/OnlineFix/4484350:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winPublic>/Documents/Steam/CODEX/4484350:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winPublic>/Documents/Steam/RUNE/4484350:
+      tags:
+      - save
+      when:
+      - os: windows
 Hatch:
   files:
     <winAppData>/GSE Saves/871190:
