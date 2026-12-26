@@ -1236384,6 +1236384,38 @@ Theory of Fear:
       - save
       when:
       - os: windows
+'Theos: Cities of Myth':
+  files:
+    <winAppData>/GSE Saves/3002130:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/Goldberg SteamEmu Saves/3002130:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winAppData>/Steam/CODEX/3002130:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winPublic>/Documents/OnlineFix/3002130:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winPublic>/Documents/Steam/CODEX/3002130:
+      tags:
+      - save
+      when:
+      - os: windows
+    <winPublic>/Documents/Steam/RUNE/3002130:
+      tags:
+      - save
+      when:
+      - os: windows
 There Are No Orcs:
   files:
     <winAppData>/GSE Saves/3480990:
