@@ -1,3 +1,2 @@
-cracks-manifest.yaml
-extra-cracks-manifest.yaml
+*.yaml
 __pycache__/

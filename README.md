@@ -61,7 +61,7 @@ This project solves the issue by cross-referencing the official Ludusavi databas
 
 | Platform | Emulator / Group | Mapped Save Path |
 | :--- | :--- | :--- |
-| **Ubisoft / Uplay** | Goldberg / R1 / CODEX / RUNE | `<winAppData>/Goldberg UplayEmu Saves/<id>`, `<winAppData>/R1 UplayEmu Saves/<id>`, `<winPublic>/Documents/uPlay/CODEX/Saves/<id>`, `<winPublic>/Documents/uPlay/RUNE/Saves/<id>` |
+| **Ubisoft / Uplay** | Goldberg / R1 / Theta / CODEX / RUNE | `<winAppData>/Goldberg UplayEmu Saves/<id>`, `<winAppData>/R1 UplayEmu Saves/<id>`, `<winAppData>/Theta/Orbit/<id>`, `<winPublic>/Documents/uPlay/CODEX/Saves/<id>`, `<winPublic>/Documents/uPlay/RUNE/Saves/<id>` |
 | **Epic Games** | Nemirtingas Epic Emu | `<winAppData>/NemirtingasEpicEmu/<Game Name>` |
 | **Rockstar Games** | Goldberg / RUNE / RLD! | `<winAppData>/Goldberg SocialClub Emu Saves/<Game Name>`, `<winPublic>/Documents/Social Club/RUNE/<Game Name>`, `<winProgramData>/Socialclub/RLD!/<Game Name>` |
 | **EA App / Origin** | Anadius / LSX Emu | `<winLocalAppData>/anadius/LSX emu/<Game Name>` |
@@ -87,16 +87,16 @@ The Python script fetches the latest upstream [ludusavi-manifest](https://github
 
 ---
 
-### Roadmap
+### Planned Improvements
 
-- **v1.2.0:** Local CLI mode & custom manifests (`python3 generate_manifest.py <url_or_local_path>`), plus optional secondary community manifests (`extra-cracks-manifest.yaml`).
-- **v1.3.0+:** Smart filtering by release era (`releaseDate`) to trim incompatible emulators, and an optional local save-folder scanner (Lite mode) for custom mini-manifests.
+- Local CLI mode & custom manifests (`python3 generate_manifest.py <url_or_local_path>`), plus optional secondary community manifests (`extra-cracks-manifest.yaml`).
 
 ---
 
 ### Credits & Acknowledgments
 
 - [Ludusavi](https://github.com/mtkennerly/ludusavi) and [ludusavi-manifest](https://github.com/mtkennerly/ludusavi-manifest) by **mtkennerly** for the backup engine and the upstream game metadata database.
+- [steamdb](https://github.com/leinstay/steamdb) by **leinstay** for release dates and multiplayer tags.
 
 ---
 
@@ -145,7 +145,7 @@ Ce projet résout le problème en croisant la base officielle de Ludusavi avec l
 
 | Plateforme | Émulateur / Groupe | Chemin de sauvegarde associé |
 | :--- | :--- | :--- |
-| **Ubisoft / Uplay** | Goldberg / R1 / CODEX / RUNE | `<winAppData>/Goldberg UplayEmu Saves/<id>`, `<winAppData>/R1 UplayEmu Saves/<id>`, `<winPublic>/Documents/uPlay/CODEX/Saves/<id>`, `<winPublic>/Documents/uPlay/RUNE/Saves/<id>` |
+| **Ubisoft / Uplay** | Goldberg / R1 / Theta / CODEX / RUNE | `<winAppData>/Goldberg UplayEmu Saves/<id>`, `<winAppData>/R1 UplayEmu Saves/<id>`, `<winAppData>/Theta/Orbit/<id>`, `<winPublic>/Documents/uPlay/CODEX/Saves/<id>`, `<winPublic>/Documents/uPlay/RUNE/Saves/<id>` |
 | **Epic Games** | Nemirtingas Epic Emu | `<winAppData>/NemirtingasEpicEmu/<Nom du Jeu>` |
 | **Rockstar Games** | Goldberg / RUNE / RLD! | `<winAppData>/Goldberg SocialClub Emu Saves/<Nom du Jeu>`, `<winPublic>/Documents/Social Club/RUNE/<Nom du Jeu>`, `<winProgramData>/Socialclub/RLD!/<Nom du Jeu>` |
 | **EA App / Origin** | Anadius / LSX Emu | `<winLocalAppData>/anadius/LSX emu/<Nom du Jeu>` |
@@ -171,16 +171,16 @@ Le script Python récupère les dernières versions de [ludusavi-manifest](https
 
 ---
 
-### Feuille de route
+### Améliorations envisagées
 
-- **v1.2.0 :** Mode CLI local et manifestes personnalisés (`python3 generate_manifest.py <url_ou_chemin_local>`), avec support optionnel de manifestes communautaires complémentaires (`extra-cracks-manifest.yaml`).
-- **v1.3.0+ :** Filtrage intelligent par époque de sortie (`releaseDate`) pour alléger les émulateurs obsolètes, et scanner local optionnel (mode Lite) pour générer un mini-manifeste sur mesure.
+- Mode CLI local et manifestes personnalisés (`python3 generate_manifest.py <url_ou_chemin_local>`), avec support optionnel de manifestes communautaires complémentaires (`extra-cracks-manifest.yaml`).
 
 ---
 
 ### Crédits et remerciements
 
 - [Ludusavi](https://github.com/mtkennerly/ludusavi) et [ludusavi-manifest](https://github.com/mtkennerly/ludusavi-manifest) par **mtkennerly** pour le moteur de sauvegarde et la base de métadonnées officielle des jeux.
+- [steamdb](https://github.com/leinstay/steamdb) par **leinstay** pour les dates de sortie et catégories multijoueur.
 
 ---
 
