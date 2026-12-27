@@ -1,7 +1,7 @@
 name: Update Ludusavi Cracks Manifest
 on:
   schedule:
-    - cron: "45 22 * * *"
+    - cron: "47 0,12 * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
           mv cracks-manifest.yaml /tmp/cracks-manifest.yaml
 
           git config user.name "github-actions[bot]"
-          git config user.email "actions@github.local"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git fetch origin data || true
           if git rev-parse --verify origin/data >/dev/null 2>&1; then
