@@ -6,7 +6,6 @@ on:
     types: [published]
   workflow_dispatch:
 
-
 permissions:
   contents: write
 
@@ -28,8 +27,9 @@ jobs:
       - name: Generate manifest
         run: python generate_manifest.py
 
-      - name: Publish daily squashed commit to data branch
+      - name: Publish manifest to data branch
         run: |
+          MAIN_SHA=$(git rev-parse --short HEAD)
           mv cracks-manifest.yaml /tmp/cracks-manifest.yaml
 
           git config user.name "github-actions[bot]"
@@ -47,14 +47,15 @@ jobs:
           git add cracks-manifest.yaml
 
           TODAY=$(date -u +'%Y-%m-%d')
-          MSG="chore(data): update $TODAY"
-          LAST_MSG=$(git log -1 --pretty=%s 2>/dev/null || echo "")
+          TITLE="chore(data): update $TODAY"
+          BODY="source: $MAIN_SHA"
+          LAST_SOURCE=$(git log -1 --pretty=%b 2>/dev/null | grep -oE 'source: [0-9a-f]+' | awk '{print $2}' || echo "")
 
           if ! git diff --staged --quiet; then
-            if [ "$LAST_MSG" = "$MSG" ]; then
-              git commit --amend -m "$MSG"
+            if [ "$LAST_SOURCE" = "$MAIN_SHA" ]; then
+              git commit --amend -m "$TITLE" -m "$BODY"
             else
-              git commit -m "$MSG"
+              git commit -m "$TITLE" -m "$BODY"
             fi
             git push --force-with-lease -u origin data
           fi
