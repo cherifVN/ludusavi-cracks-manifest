@@ -145,7 +145,7 @@ def extract_uplay_ids(data: dict) -> list[str]:
     files = data.get("files")
     if isinstance(files, dict):
         for path in files:
-            match = re.search(r"<root>/savegames/<storeUserId>/(\d+)", path)
+            match = re.search(r"(?:savegames|savegame_storage)/<storeUserId>/(\d+)", path)
             if match:
                 uplay_ids.add(match.group(1))
     return sorted(uplay_ids)
@@ -168,7 +168,7 @@ def has_store_tag(data: dict, stores: tuple[str, ...]) -> bool:
 
 
 def format_yaml_key(value: str) -> str:
-    dumped = yaml.safe_dump(value, allow_unicode=True).strip()
+    dumped = yaml.safe_dump(value, allow_unicode=True, width=4096).strip()
     if dumped.endswith("\n..."):
         dumped = dumped[:-4].strip()
     return dumped
