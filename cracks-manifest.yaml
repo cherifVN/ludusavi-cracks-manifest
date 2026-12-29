@@ -2574,7 +2574,6 @@ $1 Ride:
 '21':
   files:
     <winAppData>/.1911/938520: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/938520: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/938520: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/938520: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/938520: {tags: [save], when: [{os: windows}]}
@@ -2586,7 +2585,6 @@ $1 Ride:
     <winProgramData>/Steam/Razor1911/938520: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/938520: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/938520: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/938520: {tags: [save], when: [{os: windows}]}
 21 Days:
   files:
     <winAppData>/.1911/607660: {tags: [save], when: [{os: windows}]}
@@ -4485,7 +4483,6 @@ $1 Ride:
 50 Years:
   files:
     <winAppData>/.1911/516460: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/516460: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/516460: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/516460: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/516460: {tags: [save], when: [{os: windows}]}
@@ -4493,14 +4490,13 @@ $1 Ride:
     <winAppData>/Steam/CODEX/516460: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/516460: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/516460: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/516460: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/516460: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/516460: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/516460: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/516460: {tags: [save], when: [{os: windows}]}
 50 Years (Aleksandr Golovkin):
   files:
     <winAppData>/.1911/502740: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/502740: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/502740: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/502740: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/502740: {tags: [save], when: [{os: windows}]}
@@ -4512,7 +4508,6 @@ $1 Ride:
     <winProgramData>/Steam/Razor1911/502740: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/502740: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/502740: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/502740: {tags: [save], when: [{os: windows}]}
 500 Caliber Contractz:
   files:
     <winAppData>/.1911/2571410: {tags: [save], when: [{os: windows}]}
@@ -25756,6 +25751,7 @@ Alone:
 Alone (Avasion):
   files:
     <winAppData>/.1911/871870: {tags: [save], when: [{os: windows}]}
+    <winAppData>/EMPRESS/871870: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/871870: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/871870: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/871870: {tags: [save], when: [{os: windows}]}
@@ -25767,6 +25763,7 @@ Alone (Avasion):
     <winProgramData>/Steam/Razor1911/871870: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/871870: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/871870: {tags: [save], when: [{os: windows}]}
+    <winPublic>/EMPRESS/871870: {tags: [save], when: [{os: windows}]}
 Alone K.W.:
   files:
     <winAppData>/.1911/442000: {tags: [save], when: [{os: windows}]}
@@ -37949,7 +37946,6 @@ Arma Tactics:
     <winAppData>/Steam/CODEX/65790: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/65790: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/65790: {tags: [save], when: [{os: windows}]}
-    <winLocalAppData>/UniverseLAN/1207658661: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/RLD!/65790: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/65790: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/OnlineFix/65790: {tags: [save], when: [{os: windows}]}
@@ -44650,6 +44646,7 @@ Atomcraft:
     <winDocuments>/SkidRow/2803490: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/2803490: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/2803490: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/OnlineFix/2803490: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/2803490: {tags: [save], when: [{os: windows}]}
 Atomega:
   files:
@@ -55539,23 +55536,8 @@ Batla:
     <winPublic>/EMPRESS/338180: {tags: [save], when: [{os: windows}]}
 'Batman: Arkham Asylum':
   files:
-    <winAppData>/.1911/35010: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/35010: {tags: [save], when: [{os: windows}]}
-    <winAppData>/FLT/35010: {tags: [save], when: [{os: windows}]}
-    <winAppData>/GSE Saves/35010: {tags: [save], when: [{os: windows}]}
-    <winAppData>/Goldberg SteamEmu Saves/35010: {tags: [save], when: [{os: windows}]}
-    <winAppData>/SmartSteamEmu/35010: {tags: [save], when: [{os: windows}]}
-    <winAppData>/Steam/CODEX/35010: {tags: [save], when: [{os: windows}]}
-    <winDocuments>/SkidRow/35010: {tags: [save], when: [{os: windows}]}
-    <winLocalAppData>/SKIDROW/35010: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/UniverseLAN/1482504285: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/anadius/LSX emu/Batman Arkham Asylum: {tags: [save], when: [{os: windows}]}
-    <winProgramData>/Steam/RLD!/35010: {tags: [save], when: [{os: windows}]}
-    <winProgramData>/Steam/Razor1911/35010: {tags: [save], when: [{os: windows}]}
-    <winPublic>/Documents/OnlineFix/35010: {tags: [save], when: [{os: windows}]}
-    <winPublic>/Documents/Steam/CODEX/35010: {tags: [save], when: [{os: windows}]}
-    <winPublic>/Documents/Steam/RUNE/35010: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/35010: {tags: [save], when: [{os: windows}]}
 'Batman: Arkham City':
   files:
     <winAppData>/.1911/57400: {tags: [save], when: [{os: windows}]}
@@ -82947,11 +82929,14 @@ Broken Spell 2:
     <winAppData>/Goldberg SteamEmu Saves/2544110: {tags: [save], when: [{os: windows}]}
     <winAppData>/NemirtingasEpicEmu/Broken Sword - Shadow of the Templars Reforged: {tags: [save], when: [{os: windows}]}
     <winAppData>/SmartSteamEmu/2544110: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Steam/CODEX/2544110: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/2544110: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/2544110: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/UniverseLAN/1612971969: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/2544110: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/2544110: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/OnlineFix/2544110: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/CODEX/2544110: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/2544110: {tags: [save], when: [{os: windows}]}
 'Broken Sword 3: The Sleeping Dragon':
   files:
@@ -90809,7 +90794,6 @@ Calm Down, Stalin:
 Calm Down, Stalin - VR:
   files:
     <winAppData>/.1911/1133990: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/1133990: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/1133990: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/1133990: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/1133990: {tags: [save], when: [{os: windows}]}
@@ -90821,7 +90805,6 @@ Calm Down, Stalin - VR:
     <winProgramData>/Steam/Razor1911/1133990: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1133990: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1133990: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/1133990: {tags: [save], when: [{os: windows}]}
 Calm Waters:
   files:
     <winAppData>/.1911/541350: {tags: [save], when: [{os: windows}]}
@@ -127647,7 +127630,6 @@ Crysis 3 Remastered:
 Crysis Remastered:
   files:
     <winAppData>/.1911/1715130: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/1715130: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/1715130: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/1715130: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/1715130: {tags: [save], when: [{os: windows}]}
@@ -127656,10 +127638,10 @@ Crysis Remastered:
     <winDocuments>/SkidRow/1715130: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1715130: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/UniverseLAN/1103900211: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/1715130: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1715130: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1715130: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1715130: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/1715130: {tags: [save], when: [{os: windows}]}
 Crysis Warhead:
   files:
     <winAppData>/.1911/17330: {tags: [save], when: [{os: windows}]}
@@ -141559,7 +141541,6 @@ Dead Effect 2:
 Dead Effect 2 VR:
   files:
     <winAppData>/.1911/646200: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/646200: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/646200: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/646200: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/646200: {tags: [save], when: [{os: windows}]}
@@ -141572,7 +141553,6 @@ Dead Effect 2 VR:
     <winPublic>/Documents/OnlineFix/646200: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/646200: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/646200: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/646200: {tags: [save], when: [{os: windows}]}
 Dead End Aegis:
   files:
     <winAppData>/.1911/1835830: {tags: [save], when: [{os: windows}]}
@@ -146274,6 +146254,7 @@ Deck of Ashes:
     <winAppData>/Steam/CODEX/1016730: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/1016730: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1016730: {tags: [save], when: [{os: windows}]}
+    <winLocalAppData>/UniverseLAN/2002194845: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/RLD!/1016730: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1016730: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1016730: {tags: [save], when: [{os: windows}]}
@@ -166225,19 +166206,14 @@ Drag Star!:
 Draggable:
   files:
     <winAppData>/.1911/5786220: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/5786220: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/5786220: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/5786220: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/5786220: {tags: [save], when: [{os: windows}]}
     <winAppData>/SmartSteamEmu/5786220: {tags: [save], when: [{os: windows}]}
-    <winAppData>/Steam/CODEX/5786220: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/5786220: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/5786220: {tags: [save], when: [{os: windows}]}
-    <winProgramData>/Steam/RLD!/5786220: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/5786220: {tags: [save], when: [{os: windows}]}
-    <winPublic>/Documents/Steam/CODEX/5786220: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/5786220: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/5786220: {tags: [save], when: [{os: windows}]}
 Drago Noka:
   files:
     <winAppData>/.1911/1984790: {tags: [save], when: [{os: windows}]}
@@ -188335,6 +188311,7 @@ Enternal Liiivie:
     <winAppData>/Steam/CODEX/1202300: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/1202300: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1202300: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/1202300: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1202300: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1202300: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1202300: {tags: [save], when: [{os: windows}]}
@@ -324108,7 +324085,6 @@ Library of Ruina:
 Lichtspeer:
   files:
     <winAppData>/.1911/994040: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/994040: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/994040: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/994040: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/994040: {tags: [save], when: [{os: windows}]}
@@ -324122,7 +324098,6 @@ Lichtspeer:
     <winPublic>/Documents/OnlineFix/994040: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/994040: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/994040: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/994040: {tags: [save], when: [{os: windows}]}
 Lie In My Heart:
   files:
     <winAppData>/.1911/1116490: {tags: [save], when: [{os: windows}]}
@@ -357887,10 +357862,13 @@ Milano's Odd Job Collection:
     <winAppData>/GSE Saves/3582980: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/3582980: {tags: [save], when: [{os: windows}]}
     <winAppData>/SmartSteamEmu/3582980: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Steam/CODEX/3582980: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/3582980: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/3582980: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/UniverseLAN/2030168353: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/3582980: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/3582980: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/CODEX/3582980: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/3582980: {tags: [save], when: [{os: windows}]}
 Milanoir:
   files:
@@ -374580,7 +374558,6 @@ My Riding Stables:
 'My Riding Stables: Your Horse breeding':
   files:
     <winAppData>/.1911/938390: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/938390: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/938390: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/938390: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/938390: {tags: [save], when: [{os: windows}]}
@@ -374592,7 +374569,6 @@ My Riding Stables:
     <winProgramData>/Steam/Razor1911/938390: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/938390: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/938390: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/938390: {tags: [save], when: [{os: windows}]}
 My Russian Trip:
   files:
     <winAppData>/.1911/885170: {tags: [save], when: [{os: windows}]}
@@ -393464,6 +393440,7 @@ Nukalypse Zombie Survival:
     <winAppData>/Steam/CODEX/947940: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/947940: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/947940: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/947940: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/947940: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/947940: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/947940: {tags: [save], when: [{os: windows}]}
@@ -448001,6 +447978,20 @@ Radiator 2:
     <winProgramData>/Steam/Razor1911/385370: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/385370: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/385370: {tags: [save], when: [{os: windows}]}
+Radiator Forever:
+  files:
+    <winAppData>/.1911/385370: {tags: [save], when: [{os: windows}]}
+    <winAppData>/FLT/385370: {tags: [save], when: [{os: windows}]}
+    <winAppData>/GSE Saves/385370: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Goldberg SteamEmu Saves/385370: {tags: [save], when: [{os: windows}]}
+    <winAppData>/SmartSteamEmu/385370: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Steam/CODEX/385370: {tags: [save], when: [{os: windows}]}
+    <winDocuments>/SkidRow/385370: {tags: [save], when: [{os: windows}]}
+    <winLocalAppData>/SKIDROW/385370: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/385370: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/Razor1911/385370: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/CODEX/385370: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/RUNE/385370: {tags: [save], when: [{os: windows}]}
 Radical Dungeon Sweeper:
   files:
     <winAppData>/.1911/761170: {tags: [save], when: [{os: windows}]}
@@ -477535,6 +477526,7 @@ SCP022:
     <winAppData>/Steam/CODEX/947940: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/947940: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/947940: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/947940: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/947940: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/947940: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/947940: {tags: [save], when: [{os: windows}]}
@@ -492791,7 +492783,6 @@ Shadows of the Dungeon:
 Shadows of time:
   files:
     <winAppData>/.1911/1155090: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/1155090: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/1155090: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/1155090: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/1155090: {tags: [save], when: [{os: windows}]}
@@ -492803,7 +492794,6 @@ Shadows of time:
     <winProgramData>/Steam/Razor1911/1155090: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1155090: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1155090: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/1155090: {tags: [save], when: [{os: windows}]}
 'Shadows on the Vatican - Act I: Greed':
   files:
     <winAppData>/.1911/286360: {tags: [save], when: [{os: windows}]}
@@ -505396,7 +505386,6 @@ Sleeping Valley:
 Sleepwalker (1993):
   files:
     <winAppData>/.1911/814640: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/814640: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/814640: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/814640: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/814640: {tags: [save], when: [{os: windows}]}
@@ -505408,7 +505397,6 @@ Sleepwalker (1993):
     <winProgramData>/Steam/Razor1911/814640: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/814640: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/814640: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/814640: {tags: [save], when: [{os: windows}]}
 Sleigh Runner:
   files:
     <winAppData>/.1911/974060: {tags: [save], when: [{os: windows}]}
@@ -511585,7 +511573,6 @@ Solitaire (Sanuk Games):
 Solitaire (baKno Games):
   files:
     <winAppData>/.1911/748540: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/748540: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/748540: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/748540: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/748540: {tags: [save], when: [{os: windows}]}
@@ -511597,7 +511584,6 @@ Solitaire (baKno Games):
     <winProgramData>/Steam/Razor1911/748540: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/748540: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/748540: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/748540: {tags: [save], when: [{os: windows}]}
 Solitaire - Cat Pirate Portrait:
   files:
     <winAppData>/.1911/666800: {tags: [save], when: [{os: windows}]}
@@ -528114,10 +528100,13 @@ Star Wars Outlaws:
     <winAppData>/GSE Saves/2292260: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/2292260: {tags: [save], when: [{os: windows}]}
     <winAppData>/SmartSteamEmu/2292260: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Steam/CODEX/2292260: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/2292260: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/2292260: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/UniverseLAN/1853348102: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/2292260: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/2292260: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/CODEX/2292260: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/2292260: {tags: [save], when: [{os: windows}]}
 'Star Wars: Droid Repair Bay':
   files:
@@ -536493,7 +536482,6 @@ Street Fighter IV:
 Street Fighter V:
   files:
     <winAppData>/.1911/310950: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/310950: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/310950: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/310950: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/310950: {tags: [save], when: [{os: windows}]}
@@ -536506,7 +536494,6 @@ Street Fighter V:
     <winPublic>/Documents/OnlineFix/310950: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/310950: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/310950: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/310950: {tags: [save], when: [{os: windows}]}
 Street Fighter X Tekken:
   files:
     <winAppData>/.1911/209120: {tags: [save], when: [{os: windows}]}
@@ -561245,18 +561232,17 @@ Terminal Velocity:
 'Terminal Velocity: Boosted Edition':
   files:
     <winAppData>/.1911/1956430: {tags: [save], when: [{os: windows}]}
+    <winAppData>/EMPRESS/1956430: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/1956430: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/1956430: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/1956430: {tags: [save], when: [{os: windows}]}
     <winAppData>/SmartSteamEmu/1956430: {tags: [save], when: [{os: windows}]}
-    <winAppData>/Steam/CODEX/1956430: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/1956430: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1956430: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/UniverseLAN/1289070799: {tags: [save], when: [{os: windows}]}
-    <winProgramData>/Steam/RLD!/1956430: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1956430: {tags: [save], when: [{os: windows}]}
-    <winPublic>/Documents/Steam/CODEX/1956430: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1956430: {tags: [save], when: [{os: windows}]}
+    <winPublic>/EMPRESS/1956430: {tags: [save], when: [{os: windows}]}
 'Terminal squad: Sentinel':
   files:
     <winAppData>/.1911/1118050: {tags: [save], when: [{os: windows}]}
@@ -565282,6 +565268,7 @@ The Astrolarix:
 The Atlas Legend Pack:
   files:
     <winAppData>/.1911/338090: {tags: [save], when: [{os: windows}]}
+    <winAppData>/EMPRESS/338090: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/338090: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/338090: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/338090: {tags: [save], when: [{os: windows}]}
@@ -565293,6 +565280,7 @@ The Atlas Legend Pack:
     <winProgramData>/Steam/Razor1911/338090: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/338090: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/338090: {tags: [save], when: [{os: windows}]}
+    <winPublic>/EMPRESS/338090: {tags: [save], when: [{os: windows}]}
 The Aura Warrior:
   files:
     <winAppData>/.1911/1081320: {tags: [save], when: [{os: windows}]}
@@ -567046,6 +567034,7 @@ The Bottom of the Well:
 The Box VR:
   files:
     <winAppData>/.1911/756650: {tags: [save], when: [{os: windows}]}
+    <winAppData>/EMPRESS/756650: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/756650: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/756650: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/756650: {tags: [save], when: [{os: windows}]}
@@ -567057,6 +567046,7 @@ The Box VR:
     <winProgramData>/Steam/Razor1911/756650: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/756650: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/756650: {tags: [save], when: [{os: windows}]}
+    <winPublic>/EMPRESS/756650: {tags: [save], when: [{os: windows}]}
 The Boy Who Typed Wolf:
   files:
     <winAppData>/.1911/848730: {tags: [save], when: [{os: windows}]}
@@ -593178,7 +593168,6 @@ The Sum of All Fears:
 The Summoning:
   files:
     <winAppData>/.1911/2414350: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/2414350: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/2414350: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/2414350: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/2414350: {tags: [save], when: [{os: windows}]}
@@ -593191,7 +593180,6 @@ The Summoning:
     <winProgramData>/Steam/Razor1911/2414350: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/2414350: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/2414350: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/2414350: {tags: [save], when: [{os: windows}]}
 The Sun Never Sets:
   files:
     <winAppData>/.1911/636370: {tags: [save], when: [{os: windows}]}
@@ -596207,7 +596195,6 @@ The Walsingham Files - Chapter 2:
 The Wanderer:
   files:
     <winAppData>/.1911/530860: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/530860: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/530860: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/530860: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/530860: {tags: [save], when: [{os: windows}]}
@@ -596219,7 +596206,6 @@ The Wanderer:
     <winProgramData>/Steam/Razor1911/530860: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/530860: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/530860: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/530860: {tags: [save], when: [{os: windows}]}
 'The Wanderer: Frankenstein’s Creature':
   files:
     <winAppData>/.1911/966670: {tags: [save], when: [{os: windows}]}
@@ -612029,7 +612015,6 @@ Toy Soldiers:
 'Toy Soldiers: HD':
   files:
     <winAppData>/.1911/1446160: {tags: [save], when: [{os: windows}]}
-    <winAppData>/EMPRESS/1446160: {tags: [save], when: [{os: windows}]}
     <winAppData>/FLT/1446160: {tags: [save], when: [{os: windows}]}
     <winAppData>/GSE Saves/1446160: {tags: [save], when: [{os: windows}]}
     <winAppData>/Goldberg SteamEmu Saves/1446160: {tags: [save], when: [{os: windows}]}
@@ -612037,11 +612022,11 @@ Toy Soldiers:
     <winAppData>/Steam/CODEX/1446160: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/1446160: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1446160: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/1446160: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1446160: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/OnlineFix/1446160: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1446160: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1446160: {tags: [save], when: [{os: windows}]}
-    <winPublic>/EMPRESS/1446160: {tags: [save], when: [{os: windows}]}
 'Toy Soldiers: War Chest':
   files:
     <winAppData>/.1911/276770: {tags: [save], when: [{os: windows}]}
@@ -620390,6 +620375,7 @@ Tunnel Vision:
     <winAppData>/Steam/CODEX/1086060: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/1086060: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1086060: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/1086060: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1086060: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1086060: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1086060: {tags: [save], when: [{os: windows}]}
@@ -634720,6 +634706,23 @@ Vampire Hunters:
     <winPublic>/Documents/Steam/CODEX/1060360: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1060360: {tags: [save], when: [{os: windows}]}
     <winPublic>/EMPRESS/1060360: {tags: [save], when: [{os: windows}]}
+Vampire Party:
+  files:
+    <winAppData>/.1911/5711280: {tags: [save], when: [{os: windows}]}
+    <winAppData>/EMPRESS/5711280: {tags: [save], when: [{os: windows}]}
+    <winAppData>/FLT/5711280: {tags: [save], when: [{os: windows}]}
+    <winAppData>/GSE Saves/5711280: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Goldberg SteamEmu Saves/5711280: {tags: [save], when: [{os: windows}]}
+    <winAppData>/SmartSteamEmu/5711280: {tags: [save], when: [{os: windows}]}
+    <winAppData>/Steam/CODEX/5711280: {tags: [save], when: [{os: windows}]}
+    <winDocuments>/SkidRow/5711280: {tags: [save], when: [{os: windows}]}
+    <winLocalAppData>/SKIDROW/5711280: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/5711280: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/Razor1911/5711280: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/OnlineFix/5711280: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/CODEX/5711280: {tags: [save], when: [{os: windows}]}
+    <winPublic>/Documents/Steam/RUNE/5711280: {tags: [save], when: [{os: windows}]}
+    <winPublic>/EMPRESS/5711280: {tags: [save], when: [{os: windows}]}
 'Vampire Slave 1: A Yaoi Visual Novel':
   files:
     <winAppData>/.1911/1658830: {tags: [save], when: [{os: windows}]}
@@ -677418,6 +677421,7 @@ Zzzzz:
     <winAppData>/Steam/CODEX/1045010: {tags: [save], when: [{os: windows}]}
     <winDocuments>/SkidRow/1045010: {tags: [save], when: [{os: windows}]}
     <winLocalAppData>/SKIDROW/1045010: {tags: [save], when: [{os: windows}]}
+    <winProgramData>/Steam/RLD!/1045010: {tags: [save], when: [{os: windows}]}
     <winProgramData>/Steam/Razor1911/1045010: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/CODEX/1045010: {tags: [save], when: [{os: windows}]}
     <winPublic>/Documents/Steam/RUNE/1045010: {tags: [save], when: [{os: windows}]}
