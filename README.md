@@ -83,13 +83,13 @@ The Python script fetches the latest upstream [ludusavi-manifest](https://github
 #### 2. Repository Architecture & Automation
 - **`main` branch:** Contains the generator script (`generate_manifest.py`), GitHub Actions workflow (`.github/workflows/update.yml`), and documentation.
 - **`data` branch:** Orphan branch hosting only the generated `cracks-manifest.yaml`.
-- **Automated Sync:** GitHub Actions runs twice daily (`00:47` & `12:47 UTC`, shortly after upstream updates) and squashes same-day changes into a single dated commit (`chore(data): update YYYY-MM-DD`).
+- **Automated Sync:** GitHub Actions runs every 6 hours (`17 */6 * * * UTC`, shortly after upstream updates) and squashes same-day changes into a single dated commit (`chore(data): update YYYY-MM-DD`).
 
 ---
 
 ### Planned Improvements
 
-- Local CLI mode & custom manifests (`python3 generate_manifest.py <url_or_local_path>`), plus optional secondary community manifests (`extra-cracks-manifest.yaml`).
+- Local CLI mode & custom manifests (`python3 generate_manifest.py <url_or_local_path>`).
 
 ---
 
@@ -167,13 +167,13 @@ Le script Python récupère les dernières versions de [ludusavi-manifest](https
 #### 2. Architecture du dépôt et automatisation
 - **Branche `main` :** Contient le script générateur (`generate_manifest.py`), le workflow GitHub Actions (`.github/workflows/update.yml`) et la documentation.
 - **Branche `data` :** Branche orpheline hébergeant uniquement le fichier généré `cracks-manifest.yaml`.
-- **Synchronisation automatisée :** GitHub Actions s'exécute deux fois par jour (`00:47` et `12:47 UTC`, peu après les mises à jour amont) et fusionne les changements du même jour en un seul commit daté (`chore(data): update YYYY-MM-DD`).
+- **Synchronisation automatisée :** GitHub Actions s'exécute toutes les 6 heures (`17 */6 * * * UTC`, peu après les mises à jour amont) et fusionne les changements du même jour en un seul commit daté (`chore(data): update YYYY-MM-DD`).
 
 ---
 
 ### Améliorations envisagées
 
-- Mode CLI local et manifestes personnalisés (`python3 generate_manifest.py <url_ou_chemin_local>`), avec support optionnel de manifestes communautaires complémentaires (`extra-cracks-manifest.yaml`).
+- Mode CLI local et manifestes personnalisés (`python3 generate_manifest.py <url_ou_chemin_local>`).
 
 ---
 
