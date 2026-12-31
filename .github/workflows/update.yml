@@ -1,7 +1,7 @@
 name: Update Ludusavi Cracks Manifest
 on:
   schedule:
-    - cron: "47 0,12 * * *"
+    - cron: "17 */6 * * *"
   release:
     types: [published]
   workflow_dispatch:
