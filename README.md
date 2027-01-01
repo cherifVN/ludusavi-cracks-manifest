@@ -87,9 +87,22 @@ The Python script fetches the latest upstream [ludusavi-manifest](https://github
 
 ---
 
-### Planned Improvements
+### CLI Usage
 
-- Local CLI mode & custom manifests (`python3 generate_manifest.py <url_or_local_path>`).
+Run `generate_manifest.py` locally with no arguments (default) or with optional flags:
+
+```bash
+# Default: download upstream manifest and generate cracks-manifest.yaml
+python3 generate_manifest.py
+
+# Custom options
+python3 generate_manifest.py -i manifest.yaml -o custom.yaml -g "Cyberpunk 2077" -e rune goldberg
+```
+
+- `-i, --input`: Local path or custom URL to `manifest.yaml` (default: official upstream manifest).
+- `-o, --output`: Output YAML file path (default: `cracks-manifest.yaml`).
+- `-g, --game`: Filter games by title substring (case-insensitive).
+- `-e, --emulators`: Keep only save paths matching the given emulator keywords.
 
 ---
 
@@ -171,9 +184,22 @@ Le script Python récupère les dernières versions de [ludusavi-manifest](https
 
 ---
 
-### Améliorations envisagées
+### Utilisation en ligne de commande (CLI)
 
-- Mode CLI local et manifestes personnalisés (`python3 generate_manifest.py <url_ou_chemin_local>`).
+Exécutez `generate_manifest.py` en local sans argument (par défaut) ou avec des options facultatives :
+
+```bash
+# Par défaut : télécharge le manifeste officiel et génère cracks-manifest.yaml
+python3 generate_manifest.py
+
+# Options personnalisées
+python3 generate_manifest.py -i manifest.yaml -o custom.yaml -g "Cyberpunk 2077" -e rune goldberg
+```
+
+- `-i, --input` : Chemin local ou URL personnalisée vers `manifest.yaml` (par défaut : manifeste officiel).
+- `-o, --output` : Fichier YAML de sortie (par défaut : `cracks-manifest.yaml`).
+- `-g, --game` : Filtre les jeux par titre (insensible à la casse).
+- `-e, --emulators` : Ne conserve que les chemins correspondant aux émulateurs indiqués.
 
 ---
 

@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 # Repository: https://github.com/cherifVN/ludusavi-cracks-manifest
 
+import argparse
 import gzip
 import json
 import os
@@ -192,16 +193,54 @@ def dump_human_compact_yaml(output: dict, header_lines: list[str]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def main() -> None:
-    steamdb_meta = load_steamdb()
-    print(f"Loaded metadata for {len(steamdb_meta)} Steam apps.")
-    print("Downloading official manifest...")
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Generate per-game save manifest for Ludusavi."
+    )
+    parser.add_argument(
+        "-i", "--input",
+        default=MANIFEST_URL,
+        help="Local path or custom URL to manifest.yaml (default: official Ludusavi manifest)",
+    )
+    parser.add_argument(
+        "-o", "--output",
+        default="cracks-manifest.yaml",
+        help="Output YAML file path (default: cracks-manifest.yaml)",
+    )
+    parser.add_argument(
+        "-g", "--game",
+        default=None,
+        help="Filter games by title substring (case-insensitive)",
+    )
+    parser.add_argument(
+        "-e", "--emulators",
+        nargs="+",
+        default=None,
+        help="Filter save paths by emulator keyword (e.g. rune goldberg codex onlinefix)",
+    )
+    return parser.parse_args()
+
+
+def load_source_manifest(source: str) -> dict:
+    if os.path.exists(source):
+        print(f"Loading local manifest: {source}...")
+        with open(source, "r", encoding="utf-8") as f:
+            return yaml.safe_load(f) or {}
+    print(f"Downloading manifest from {source}...")
     req = urllib.request.Request(
-        MANIFEST_URL,
+        source,
         headers={"User-Agent": "ludusavi-cracks-manifest"},
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
-        official = yaml.safe_load(resp.read().decode("utf-8"))
+        return yaml.safe_load(resp.read().decode("utf-8")) or {}
+
+
+def main() -> None:
+    args = parse_args()
+    steamdb_meta = load_steamdb()
+    print(f"Loaded metadata for {len(steamdb_meta)} Steam apps.")
+    official = load_source_manifest(args.input)
 
     output = {}
     print("Generating cracks-manifest.yaml...")
@@ -209,6 +248,8 @@ def main() -> None:
         if not isinstance(data, dict) or "alias" in data:
             continue
         lower_name = game_name.lower()
+        if args.game and args.game.lower() not in lower_name:
+            continue
         if any(kw in lower_name for kw in EXCLUDED_KEYWORDS):
             continue
         if not supports_windows(data):
@@ -245,6 +286,10 @@ def main() -> None:
         if has_store_tag(data, ("origin", "ea")) or has_platform_keyword(data, ("electronic arts", "ea games", "origin games")):
             mapped_paths.extend(tpl.replace("{name}", safe_name) for tpl in EA_TEMPLATES)
 
+        if args.emulators:
+            emu_filters = [e.lower() for e in args.emulators]
+            mapped_paths = [p for p in mapped_paths if any(e in p.lower() for e in emu_filters)]
+
         if mapped_paths:
             output[game_name] = {
                 "files": {
@@ -254,10 +299,10 @@ def main() -> None:
             }
 
     rendered = dump_human_compact_yaml(output, HEADER_LINES)
-    with open("cracks-manifest.yaml", "w", encoding="utf-8") as f:
+    with open(args.output, "w", encoding="utf-8") as f:
         f.write(rendered)
 
-    print(f"Done: {len(output)} games generated in cracks-manifest.yaml")
+    print(f"Done: {len(output)} games generated in {args.output}")
 
 
 if __name__ == "__main__":
