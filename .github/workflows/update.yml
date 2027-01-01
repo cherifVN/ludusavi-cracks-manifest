@@ -35,9 +35,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          HAS_DATA=false
           git fetch origin data || true
           if git rev-parse --verify origin/data >/dev/null 2>&1; then
             git checkout -B data origin/data
+            HAS_DATA=true
           else
             git checkout --orphan data
           fi
@@ -47,12 +49,15 @@ jobs:
           git add cracks-manifest.yaml
 
           TODAY=$(date -u +'%Y-%m-%d')
-          TITLE="chore(data): update $TODAY"
+          if [ "${{ github.event_name }}" = "release" ]; then
+            TITLE="chore(data): release ${{ github.event.release.tag_name }} ($TODAY)"
+          else
+            TITLE="chore(data): update $TODAY"
+          fi
           BODY="source: $MAIN_SHA"
-          LAST_SOURCE=$(git log -1 --pretty=%b 2>/dev/null | grep -oE 'source: [0-9a-f]+' | awk '{print $2}' || echo "")
 
           if ! git diff --staged --quiet; then
-            if [ "$LAST_SOURCE" = "$MAIN_SHA" ]; then
+            if [ "$HAS_DATA" = "true" ] && [ "${{ github.event_name }}" != "release" ]; then
               git commit --amend -m "$TITLE" -m "$BODY"
             else
               git commit -m "$TITLE" -m "$BODY"
