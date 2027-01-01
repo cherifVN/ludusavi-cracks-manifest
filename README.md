@@ -83,7 +83,7 @@ The Python script fetches the latest upstream [ludusavi-manifest](https://github
 #### 2. Repository Architecture & Automation
 - **`main` branch:** Contains the generator script (`generate_manifest.py`), GitHub Actions workflow (`.github/workflows/update.yml`), and documentation.
 - **`data` branch:** Orphan branch hosting only the generated `cracks-manifest.yaml`.
-- **Automated Sync:** GitHub Actions runs every 6 hours (`17 */6 * * * UTC`, shortly after upstream updates) and squashes same-day changes into a single dated commit (`chore(data): update YYYY-MM-DD`).
+- **Automated Sync:** GitHub Actions runs every 6 hours (`17 */6 * * * UTC`, shortly after upstream updates) and amends the latest commit on `data` (`chore(data): update YYYY-MM-DD`), creating a new commit only on published releases.
 
 ---
 
@@ -167,7 +167,7 @@ Le script Python récupère les dernières versions de [ludusavi-manifest](https
 #### 2. Architecture du dépôt et automatisation
 - **Branche `main` :** Contient le script générateur (`generate_manifest.py`), le workflow GitHub Actions (`.github/workflows/update.yml`) et la documentation.
 - **Branche `data` :** Branche orpheline hébergeant uniquement le fichier généré `cracks-manifest.yaml`.
-- **Synchronisation automatisée :** GitHub Actions s'exécute toutes les 6 heures (`17 */6 * * * UTC`, peu après les mises à jour amont) et fusionne les changements du même jour en un seul commit daté (`chore(data): update YYYY-MM-DD`).
+- **Synchronisation automatisée :** GitHub Actions s'exécute toutes les 6 heures (`17 */6 * * * UTC`, peu après les mises à jour amont) et met à jour le dernier commit sur `data` (`chore(data): update YYYY-MM-DD`), ne créant un nouveau commit qu'à chaque nouvelle Release publiée.
 
 ---
 
