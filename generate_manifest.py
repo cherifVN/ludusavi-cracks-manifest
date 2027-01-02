@@ -226,14 +226,14 @@ def load_source_manifest(source: str) -> dict:
     if os.path.exists(source):
         print(f"Loading local manifest: {source}...")
         with open(source, "r", encoding="utf-8") as f:
-            return yaml.safe_load(f) or {}
+            return yaml.safe_load(f.read().replace("\t", " ")) or {}
     print(f"Downloading manifest from {source}...")
     req = urllib.request.Request(
         source,
         headers={"User-Agent": "ludusavi-cracks-manifest"},
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
-        return yaml.safe_load(resp.read().decode("utf-8")) or {}
+        return yaml.safe_load(resp.read().decode("utf-8").replace("\t", " ")) or {}
 
 
 def main() -> None:
